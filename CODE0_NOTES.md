@@ -7,3 +7,8 @@
 - **How Code0 Helped:** Generated `server/models/Service.js` defining the service readiness fields, nested boolean checklist, and status enums.
 - **Independently Verified:** Verified schema defaults, string trimming, required field constraints, and enum validation rules.
 - **Outcome:** Data model is ready for Express CRUD and release-gate routes.
+
+### Activity 3: Service CRUD API, Readiness Calculator, Release Gate & Unit Tests
+- **How Code0 Helped:** Generated `server/controllers/serviceController.js`, `server/routes/serviceRoutes.js`, centralized error handling in `server/server.js`, and a 9-test suite in `server/test/`.
+- **Independently Verified:** Ran `npm test` (9/9 passing) confirming readiness score calculation (`0/33/67/100`), HTTP `400` Release Gate blocking below 100%, auto-downgrade on unchecked items, filtered search, and deletion.
+- **Outcome:** Backend REST API is complete and verified.
